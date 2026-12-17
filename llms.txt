@@ -2,25 +2,27 @@
 
 > On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects
 
-## Documentation
+## Start here
 
-- [README](README.md): project overview and primary usage documentation.
-- [AGENTS.md](AGENTS.md): repository-specific instructions for coding agents.
-- [CONTRIBUTING.md](CONTRIBUTING.md): contribution workflow.
-- [CLI.md](CLI.md): command-line usage.
-- [LICENSE](LICENSE): license terms.
-- [docs/](docs/): detailed technical documentation and references.
+- [README](./README.md): Project overview and primary usage documentation.
 
-## Project structure
+## Project documentation
 
-- `Adobe-Extension/`.
-- `AutoSubs-App/`.
-- `Mac-Package/`.
-- `Resolve-Integration/`.
-- `docs/`.
-- `plans/`.
+- [Cli](./CLI.md): Command-line usage.
+- [Resolve Api](./.agents/skills/davinci-resolve-fusion/references/resolve-api.md): API reference.
+- [Gitlab Api](./.agents/skills/greploop/references/gitlab-api.md): API reference.
+- [Binclip](./.agents/skills/davinci-resolve-fusion/references/fusion-manual/classes/binclip.md)
+- [Bold Cep Guide](./Adobe-Extension/bold-cep-guide.md): Project documentation and usage guide.
 
-## Repository
+## AI context
 
-- [GitHub repository](https://github.com/empresanjanini/auto-subs)
-- Default branch: `main`.
+- [Agents](./AGENTS.md): Instructions and context for AI coding agents.
+- [Davinci Resolve Fusion skill](./.agents/skills/davinci-resolve-fusion/SKILL.md): AI agent skill for Davinci Resolve Fusion.
+- [Greploop skill](./.agents/skills/greploop/SKILL.md): AI agent skill for Greploop.
+- [Prepare Release skill](./.agents/skills/prepare-release/SKILL.md): AI agent skill for Prepare Release.
+
+## Optional
+
+- [Contributing](./CONTRIBUTING.md): How to contribute to the project.
+- [Changelog](./Adobe-Extension/CHANGELOG.md): Release and change history.
+- [Arch Linux](./docs/arch-linux.md): Additional project documentation.
